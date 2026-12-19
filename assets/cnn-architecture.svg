@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 444" width="1680" height="444" role="img" aria-labelledby="title desc">
+  <title id="title">垃圾分类 CNN 从图片到六类得分</title>
+  <desc id="desc">128 × 128 RGB 图片经四个卷积模块，通道数依次为 32、64、128、256。自适应平均池化后展平为 4096 维，经两层全连接输出六类得分。</desc>
+  <rect width="1680" height="444" rx="32" fill="#f4f8f5"/>
+  <rect x="276" y="26" width="1012" height="392" rx="26" fill="#dcefe6"/>
+  <rect x="1310" y="26" width="344" height="392" rx="26" fill="#ffebcd"/>
+  <g font-family="Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" fill="#103f35">
+    <g font-size="33" font-weight="700">
+      <text x="138" y="90">输入图像</text>
+      <text x="782" y="90">CNN 特征提取</text>
+      <text x="1482" y="90" fill="#843f0a">垃圾六分类</text>
+    </g>
+    <!-- Cardboard box -->
+    <rect x="60" y="142" width="156" height="156" rx="21" fill="#114e40"/>
+    <path d="M138 163 194 190 138 217 82 190Z" fill="#b6f3ca"/>
+    <path d="M82 196 135 222 135 279 82 251Z" fill="#79dca7"/>
+    <path d="M141 222 194 196 194 251 141 279Z" fill="#4ebd90"/>
+    <path d="M105 179 118 173 174 200 161 206Z M161 212 174 206 174 229 161 236Z" fill="#258366"/>
+    <path d="M94 234 114 244 M94 243 107 250" stroke="#155c48" stroke-width="4" stroke-linecap="round"/>
+    <rect x="312" y="151" width="224" height="138" rx="17" fill="#fff"/>
+    <g font-size="28" font-weight="600">
+      <text x="424" y="193">3 × 3 卷积</text>
+      <text x="424" y="231">BN + ReLU</text>
+      <text x="424" y="269">最大池化</text>
+    </g>
+    <rect x="608" y="129" width="88" height="182" rx="11" fill="#317b63"/>
+    <rect x="706" y="145" width="88" height="150" rx="11" fill="#246b55"/>
+    <rect x="804" y="161" width="88" height="118" rx="11" fill="#165944"/>
+    <rect x="902" y="177" width="88" height="86" rx="11" fill="#0b473b"/>
+    <g fill="#fff" font-size="29" font-weight="600">
+      <text x="652" y="230">32</text><text x="750" y="230">64</text>
+      <text x="848" y="230">128</text><text x="946" y="230">256</text>
+    </g>
+    <rect x="1060" y="151" width="198" height="138" rx="17" fill="#fff"/>
+    <g font-size="28" font-weight="600">
+      <text x="1159" y="193">自适应</text>
+      <text x="1159" y="231">平均池化</text>
+      <text x="1159" y="269">256 × 4 × 4</text>
+    </g>
+    <rect x="1350" y="151" width="264" height="138" rx="17" fill="#984808"/>
+    <g font-size="29" fill="#fff" font-weight="600">
+      <text x="1482" y="211">两层全连接</text>
+      <text x="1482" y="257">4096 → 256 → 6</text>
+    </g>
+    <g stroke="#618575" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M228 220H298m-15-12 15 12-15 12"/>
+      <path d="M547 220H595m-15-12 15 12-15 12"/>
+      <path d="M1001 220H1047m-15-12 15 12-15 12"/>
+      <path d="M1270 220H1336m-15-12 15 12-15 12"/>
+    </g>
+    <g font-size="26" font-weight="500">
+      <text x="138" y="366">128 × 128 RGB</text>
+      <text x="424" y="366">每个模块的操作</text>
+      <text x="799" y="366">四个模块的输出通道数</text>
+      <text x="1159" y="366">展平为 4096 维</text>
+      <text x="1482" y="366" fill="#843f0a">输出六个类别得分</text>
+    </g>
+  </g>
+</svg>
