@@ -6,3 +6,10 @@ __pycache__/
 .vscode/
 dataset/
 outputs/split.json
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.coverage
+outputs/accuracy.png
+outputs/loss.png

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 268" width="1080" height="268" role="img" aria-labelledby="title desc">
+<title id="title">TrashNet 六分类测试结果</title>
+<desc id="desc">测试准确率 79.05%，右侧为六类召回率</desc>
+<rect width="1080" height="268" rx="18" fill="#10253B"/>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" fill="#F4FAFF">
+<text x="42" y="46" font-size="17" letter-spacing="3" fill="#78E6CA">PYTORCH  /  TRASHNET</text>
+<text x="40" y="110" font-size="46" font-weight="bold">垃圾图像六分类</text>
+<text x="42" y="166" font-size="24" fill="#C5D9EF">4 层卷积 · 128 × 128 RGB</text>
+<text x="42" y="226" font-size="31" font-weight="bold" fill="#78E6CA">79.05%</text>
+<text x="175" y="225" font-size="20">测试准确率 · 200 / 253</text>
+<path d="M500 34V234" stroke="#37536D"/>
+<text x="544" y="37" font-size="17" fill="#BFD4EA">各类别召回率</text>
+<text x="544" y="68" font-size="18">纸板</text><rect x="638" y="55" width="307" height="12" rx="6" fill="#29465F"/><rect x="638" y="55" width="284.54" height="12" rx="6" fill="#60DCC0"/><text x="1037" text-anchor="end" y="68" font-size="18">92.68%</text>
+<text x="544" y="100" font-size="18">纸张</text><rect x="638" y="87" width="307" height="12" rx="6" fill="#29465F"/><rect x="638" y="87" width="265.37" height="12" rx="6" fill="#60DCC0"/><text x="1037" text-anchor="end" y="100" font-size="18">86.44%</text>
+<text x="544" y="132" font-size="18">玻璃</text><rect x="638" y="119" width="307" height="12" rx="6" fill="#29465F"/><rect x="638" y="119" width="264.02" height="12" rx="6" fill="#60DCC0"/><text x="1037" text-anchor="end" y="132" font-size="18">86.00%</text>
+<text x="544" y="164" font-size="18">塑料</text><rect x="638" y="151" width="307" height="12" rx="6" fill="#29465F"/><rect x="638" y="151" width="213.02" height="12" rx="6" fill="#60DCC0"/><text x="1037" text-anchor="end" y="164" font-size="18">69.39%</text>
+<text x="544" y="196" font-size="18">金属</text><rect x="638" y="183" width="307" height="12" rx="6" fill="#29465F"/><rect x="638" y="183" width="194.68" height="12" rx="6" fill="#60DCC0"/><text x="1037" text-anchor="end" y="196" font-size="18">63.41%</text>
+<text x="544" y="228" font-size="18">其他垃圾</text><rect x="638" y="215" width="307" height="12" rx="6" fill="#29465F"/><rect x="638" y="215" width="188.92" height="12" rx="6" fill="#60DCC0"/><text x="1037" text-anchor="end" y="228" font-size="18">61.54%</text>
+</g></svg>
