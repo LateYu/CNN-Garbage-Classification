@@ -1,5 +1,3 @@
-![TrashNet 六分类测试准确率 79.05%，六类召回率见下方分析](assets/recall.svg)
-
 # 基于 CNN 的智能垃圾分类系统
 
 [![自动测试](https://github.com/LateYu/CNN-Garbage-Classification/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/LateYu/CNN-Garbage-Classification/actions/workflows/test.yml)
@@ -8,6 +6,8 @@
 ![Gradio](https://img.shields.io/badge/Gradio-5%20%7C%206-F59E0B)
 
 用 PyTorch 从零搭建四层卷积网络，识别单张照片中的**纸板、玻璃、金属、纸张、塑料和其他垃圾**。仓库附带[训练好的权重](outputs/best_model.pth)，可以直接在 Gradio 网页中试用，也可以从数据划分开始完整训练。
+
+![垃圾分类 CNN 结构图：128 × 128 图片经过四个卷积模块、自适应平均池化和两层全连接，得到六类得分](assets/cnn-architecture.svg)
 
 | 测试准确率 | 宏平均 F1 | 最佳验证准确率 | 模型参数量 |
 | :---: | :---: | :---: | :---: |
@@ -105,6 +105,8 @@ flowchart TD
 为什么全连接层接收 **4,096** 个输入？池化后共有 256 张特征图，每张保留 4 × 4 个值，展平后就是 256 × 4 × 4 = 4,096。运行 `python model.py` 可以检查两张图片的输出形状 `[2, 6]`。
 
 ## 准确率分析
+
+![TrashNet 六分类测试准确率 79.05%，六类召回率见下方分析](assets/recall.svg)
 
 独立测试集共 **253 张**，模型答对 **200 张**，误判 **53 张**，交叉熵损失为 **0.5353**。以下统计来自[测试报告](outputs/test_report.txt)。
 
